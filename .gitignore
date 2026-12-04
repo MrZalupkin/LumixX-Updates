@@ -1,0 +1,7 @@
+# Publisher scripts and their tests stay on the developer machine.
+*.bat
+*.cmd
+*.ps1
+*.psm1
+*.psd1
+/tests/
