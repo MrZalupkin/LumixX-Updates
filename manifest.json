@@ -1,12 +1,12 @@
 {
     "schemaVersion":  1,
     "product":  "LumixX",
-    "updatedAt":  "2026-12-04T18:31:51.8557415+00:00",
+    "updatedAt":  "2026-12-04T18:59:53.1681377+00:00",
     "mod":  {
-                "version":  "1.0.6",
+                "version":  "1.0.7",
                 "file":  "HassleMod.dll",
-                "url":  "https://github.com/MrZalupkin/LumixX-Updates/releases/download/mod-v1.0.6/HassleMod.dll",
-                "sha256":  "a3f1a1941e31de90e2308a4cf5501a2a5f282a7d02478824f0358c2c166b1d95"
+                "url":  "https://github.com/MrZalupkin/LumixX-Updates/releases/download/mod-v1.0.7/HassleMod.dll",
+                "sha256":  "7bea94ddd13433f37d484a22b3245201279f9d3f2fac60b2718cd739119ef52d"
             },
     "launcher":  {
                      "version":  "1.0.6",
