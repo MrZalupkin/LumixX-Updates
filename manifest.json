@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "product": "LumixX",
-  "updatedAt": "2026-12-20T19:00:36Z",
+  "updatedAt": "2026-12-20T19:07:56Z",
   "mod": {
     "version": "2.1.3",
     "file": "HassleMod.dll",
@@ -9,9 +9,9 @@
     "sha256": "9e7e18294ade4cd2d22c5d6b4c096dc72971bf7cbd91a7c4f53509c16492c3a4"
   },
   "launcher": {
-    "version": "2.1.4",
+    "version": "2.1.5",
     "file": "LumixXLauncher.exe",
-    "url": "https://github.com/MrZalupkin/LumixX-Updates/releases/download/launcher-v2.1.4/LumixXLauncher.exe",
-    "sha256": "51729cd1473afcc0f5faf09f98ee9f0c552c46e41900953d1de1487d077aa41d"
+    "url": "https://github.com/MrZalupkin/LumixX-Updates/releases/download/launcher-v2.1.5/LumixXLauncher.exe",
+    "sha256": "d315b6288b8dbdd9a83bea61797b332a4818cdf7845a39b2fb1c414f69dc6527"
   }
 }
