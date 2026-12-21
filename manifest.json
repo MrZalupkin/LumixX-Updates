@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "product": "LumixX",
-  "updatedAt": "2026-12-21T09:41:26.789331Z",
+  "updatedAt": "2026-12-21T10:02:16.703085Z",
   "mod": {
-    "version": "2.1.4",
+    "version": "2.1.5",
     "file": "HassleMod.dll",
     "url": "",
-    "sha256": "7f99acf195195590ee43335f676e8da5c84ddf629595c47b831bca82f4154a4b"
+    "sha256": "ea0ec3459486d1b3c3c7d0d512a2d5d5e6a35edbd368bfe217e940392ef2b3f6"
   },
   "launcher": {
     "version": "2.1.9",
